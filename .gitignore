@@ -1,0 +1,9 @@
+# Obsidian local-only state (workspace layout, per-device caches) — never share these
+.obsidian/workspace.json
+.obsidian/workspace.json.bak
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS junk
+.DS_Store
